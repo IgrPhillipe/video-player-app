@@ -44,7 +44,12 @@ NEXT_PUBLIC_DB_NAME=          # MongoDB database name
 yarn dev
 ```
 
-The app runs at http://localhost:3000. Other scripts: `yarn build`, `yarn start`, `yarn lint`, `yarn type-check`, `yarn format`, `yarn validate`.
+The app runs at http://localhost:3000. Other scripts:
+- `yarn build` / `yarn start`: build and serve for production
+- `yarn lint`: run ESLint
+- `yarn type-check`: type-check with `tsc`
+- `yarn format`: format with Prettier
+- `yarn validate`: format, type-check and lint
 
 ## Project Structure
 ```text
